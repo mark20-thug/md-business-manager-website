@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' http://localhost:8080 http://127.0.0.1:8080 http://localhost:5173 http://127.0.0.1:5173 ws://localhost:5173 ws://127.0.0.1:5173; object-src 'none'; base-uri 'self'"
+    />
+    <meta
+      name="description"
+      content="MD Business Manager is an all-in-one POS and business management system with online syncing for sales, inventory, customers, credit, suppliers, and reports."
+    />
+    <link rel="icon" type="image/png" href="./favicon.png" />
+    <title>MD Business Manager — Online POS &amp; Business Management</title>
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('md-theme') || 'system';
+          var dark = stored === 'dark' || (stored === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          var theme = dark ? 'dark' : 'light';
+          document.documentElement.dataset.theme = theme;
+          document.documentElement.style.colorScheme = theme;
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-DKU6KZkI.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DNwzgs6S.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
